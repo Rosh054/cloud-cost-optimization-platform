@@ -1,0 +1,14 @@
+project_name = "cost-opt"
+aws_region   = "us-east-1"
+environment  = "dev"
+
+# Adjust thresholds for your account
+monthly_spend_alarm_usd    = 1000
+daily_spend_spike_usd      = 200
+recommendation_count_alarm = 50
+
+# Daily at 06:00 UTC
+schedule_expression = "cron(0 6 * * ? *)"
+
+# Optional: linked accounts for Cost Explorer (comma-separated)
+# linked_account_ids = "111122223333,444455556666"

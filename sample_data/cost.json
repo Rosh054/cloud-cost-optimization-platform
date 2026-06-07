@@ -1,0 +1,63 @@
+{
+  "source": "demo-seeded",
+  "collected_at": "2026-06-01",
+  "lookback_days": 30,
+  "month_to_date_usd": 2847.52,
+  "daily_by_service": [
+    {"date": "2026-05-25", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 42.10},
+    {"date": "2026-05-25", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-25", "service": "Amazon Simple Storage Service", "cost_usd": 12.30},
+    {"date": "2026-05-25", "service": "AWS Lambda", "cost_usd": 3.20},
+    {"date": "2026-05-26", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 41.80},
+    {"date": "2026-05-26", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-26", "service": "Amazon Simple Storage Service", "cost_usd": 12.45},
+    {"date": "2026-05-26", "service": "AWS Lambda", "cost_usd": 3.15},
+    {"date": "2026-05-27", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 42.00},
+    {"date": "2026-05-27", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-27", "service": "Amazon Simple Storage Service", "cost_usd": 12.40},
+    {"date": "2026-05-27", "service": "AWS Lambda", "cost_usd": 3.10},
+    {"date": "2026-05-28", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 41.90},
+    {"date": "2026-05-28", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-28", "service": "Amazon Simple Storage Service", "cost_usd": 12.50},
+    {"date": "2026-05-28", "service": "AWS Lambda", "cost_usd": 3.25},
+    {"date": "2026-05-29", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 42.05},
+    {"date": "2026-05-29", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-29", "service": "Amazon Simple Storage Service", "cost_usd": 12.35},
+    {"date": "2026-05-29", "service": "AWS Lambda", "cost_usd": 3.18},
+    {"date": "2026-05-30", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 41.75},
+    {"date": "2026-05-30", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-30", "service": "Amazon Simple Storage Service", "cost_usd": 12.42},
+    {"date": "2026-05-30", "service": "AWS Lambda", "cost_usd": 3.22},
+    {"date": "2026-05-31", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 42.00},
+    {"date": "2026-05-31", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-05-31", "service": "Amazon Simple Storage Service", "cost_usd": 12.38},
+    {"date": "2026-05-31", "service": "AWS Lambda", "cost_usd": 3.20},
+    {"date": "2026-06-01", "service": "Amazon Elastic Compute Cloud - Compute", "cost_usd": 95.40},
+    {"date": "2026-06-01", "service": "Amazon Relational Database Service", "cost_usd": 18.50},
+    {"date": "2026-06-01", "service": "Amazon Simple Storage Service", "cost_usd": 12.55},
+    {"date": "2026-06-01", "service": "AWS Lambda", "cost_usd": 3.30}
+  ],
+  "daily_by_account": [
+    {"date": "2026-06-01", "account_id": "111122223333", "cost_usd": 129.75}
+  ],
+  "daily_by_usage_type": [
+    {"date": "2026-06-01", "usage_type": "BoxUsage:t3.medium", "cost_usd": 62.40},
+    {"date": "2026-06-01", "usage_type": "RDS:db.t3.small", "cost_usd": 18.50}
+  ],
+  "total_by_service": {
+    "Amazon Elastic Compute Cloud - Compute": 431.90,
+    "Amazon Relational Database Service": 129.50,
+    "Amazon Simple Storage Service": 86.35,
+    "AWS Lambda": 22.60
+  },
+  "daily_totals": [
+    {"date": "2026-05-25", "total_cost_usd": 76.10},
+    {"date": "2026-05-26", "total_cost_usd": 75.90},
+    {"date": "2026-05-27", "total_cost_usd": 76.00},
+    {"date": "2026-05-28", "total_cost_usd": 76.15},
+    {"date": "2026-05-29", "total_cost_usd": 76.08},
+    {"date": "2026-05-30", "total_cost_usd": 75.89},
+    {"date": "2026-05-31", "total_cost_usd": 76.08},
+    {"date": "2026-06-01", "total_cost_usd": 129.75}
+  ]
+}

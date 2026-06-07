@@ -1,0 +1,69 @@
+{
+  "source": "demo-seeded",
+  "collected_at": "2026-06-01T12:00:00Z",
+  "ebs_volumes": [
+    {
+      "volume_id": "vol-0abc123def456789",
+      "size_gb": 100,
+      "volume_type": "gp3",
+      "state": "available",
+      "attached": false,
+      "attached_to": null,
+      "create_time": "2026-01-15T10:00:00Z"
+    },
+    {
+      "volume_id": "vol-0fed987654321cba",
+      "size_gb": 50,
+      "volume_type": "gp3",
+      "state": "in-use",
+      "attached": true,
+      "attached_to": "i-0fedcba9876543210",
+      "create_time": "2025-11-01T08:00:00Z"
+    },
+    {
+      "volume_id": "vol-0111222333444555",
+      "size_gb": 20,
+      "volume_type": "gp2",
+      "state": "available",
+      "attached": false,
+      "attached_to": null,
+      "create_time": "2025-08-20T14:30:00Z"
+    }
+  ],
+  "ebs_snapshots": [
+    {
+      "snapshot_id": "snap-0aaa111bbb222ccc",
+      "volume_id": "vol-deleted00001",
+      "size_gb": 80,
+      "start_time": "2025-12-01T00:00:00Z",
+      "description": "Pre-migration backup"
+    },
+    {
+      "snapshot_id": "snap-0ddd444eee555fff",
+      "volume_id": "vol-0fed987654321cba",
+      "size_gb": 50,
+      "start_time": "2026-05-15T00:00:00Z",
+      "description": "Weekly backup"
+    }
+  ],
+  "s3_buckets": [
+    {
+      "bucket_name": "demo-app-logs-prod",
+      "creation_date": "2024-06-01T00:00:00Z",
+      "has_lifecycle_policy": false,
+      "size_bytes": 536870912000
+    },
+    {
+      "bucket_name": "demo-app-assets",
+      "creation_date": "2024-01-10T00:00:00Z",
+      "has_lifecycle_policy": true,
+      "size_bytes": 10737418240
+    },
+    {
+      "bucket_name": "demo-data-archive",
+      "creation_date": "2023-03-15T00:00:00Z",
+      "has_lifecycle_policy": false,
+      "size_bytes": 214748364800
+    }
+  ]
+}
